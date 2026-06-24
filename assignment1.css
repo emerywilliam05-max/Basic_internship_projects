@@ -1,0 +1,74 @@
+nav ul{
+    display: flex;
+    flex-direction: row;
+    list-style: none;
+    padding-left: 600px;
+}
+nav ul li{
+    padding: 4px;
+}
+nav ul li:hover{
+    padding: 4px;
+    transform: translateY(5px);
+    transition: ease-in;
+}
+nav ul a{
+    background: linear-gradient(to left, pink,rgb(66, 209, 130));
+    text-decoration: none;
+    color: black;
+    padding: 15px;
+    border-radius: 4px;
+}
+nav ul a:hover{
+    background: linear-gradient(to right, pink,rgb(66, 209, 130));
+    text-decoration: none;
+    color: rgb(238, 231, 231);
+    padding: 15px;
+    border-radius: 4px;
+}
+header h1{
+    background-color: pink;
+    border: 2px solid;
+    padding: 20px;
+    text-align: center;
+}
+nav h1{
+    background-color: pink;
+    border: 2px solid;
+    padding: 20px;
+    text-align: center;
+}
+.main-container{
+    display: flex;
+    flex-direction: row;
+}
+.side1{
+    margin: 4px;
+    flex: 1;
+    padding: 60px;
+    background-color: pink;
+    border: 2px solid;
+    text-align: center;
+}
+.main-content{
+    margin: 4px;
+    flex: 8;
+    padding: 60px;
+    background-color: pink;
+    border: 2px solid;
+    text-align: center;
+}
+.side2{
+    margin: 4px;
+    flex: 1;
+    padding: 60px;
+    background-color: pink;
+    border: 2px solid;
+    text-align: center;
+}
+footer{
+    background-color: pink;
+    border: 2px solid;
+    padding: 20px;
+    text-align: center;
+}
