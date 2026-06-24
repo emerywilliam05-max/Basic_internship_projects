@@ -1,0 +1,43 @@
+body{
+    margin-top: 100px;
+    min-height: auto;
+    justify-self: center;
+    text-align: center;
+    background-color: antiquewhite;
+}
+.container{
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 1px 1px 14px 8px rgb(55, 57, 58);
+    width: 600px;
+    display: flex;
+    flex-wrap: wrap;
+    text-align: center;
+    justify-content: center;
+}
+.card{
+    border-radius: 10px;
+    background-color: skyblue;
+}
+.img{
+    padding: 20px;
+    display: flex;
+    flex-direction: row;
+}
+.img img{
+    border-radius: 15px;
+}
+
+.img p{
+    padding-right: 10px;
+    text-align: justify;
+    width: 300px;
+    flex: 6;
+}
+.text h3{
+    color: rgb(226, 71, 10);
+}
+.text p{
+    text-align: justify;
+    font-size: 20px;
+}
